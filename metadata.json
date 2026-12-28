@@ -1,0 +1,6 @@
+{
+  "name": "Crown Shy — 70 Pine Street, New York",
+  "description": "Michelin-starred contemporary American dining inside 70 Pine Street in Lower Manhattan. Explore verified menus, interactive 3D architecture and dish studies, reservations, and private dining.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

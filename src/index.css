@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --cs-bg: #0D0D0F;
+    --cs-surface: #151519;
+    --cs-surface-elevated: #1C1C22;
+    --cs-ink: #F4EFE6;
+    --cs-muted: #B3ACA0;
+    --cs-accent: #C9A25D;
+    --cs-accent-hover: #E0BE7D;
+    --cs-border: rgba(201, 162, 93, 0.16);
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--cs-bg);
+    color: var(--cs-ink);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Clean Art Deco hairline scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0D0D0F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 162, 93, 0.28);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(201, 162, 93, 0.5);
+}
+
+@media print {
+  header, footer, nav, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+}
